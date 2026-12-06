@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+/data/*
+!/data/README.md
+!/data/splits/
+/data/splits/*
+!/data/splits/folds.csv
+/artifacts/
+/outputs/
+/checkpoints/
+*.npy
+*.safetensors
