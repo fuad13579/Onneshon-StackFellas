@@ -1,0 +1,22 @@
+{
+  "id": "fuadbinsattar/onneshon-mistral32-24b-ft-f0",
+  "title": "onneshon-mistral32-24b-ft-f0",
+  "code_file": "train_mistral32_24b_ft.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "fuadbinsattar/onneshon-stackfellas-locked-folds",
+    "fuadbinsattar/onneshon-catboost-stack-outputs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "ruet-cse-fest-2-k-27-datathon"
+  ],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
