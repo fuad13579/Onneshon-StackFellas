@@ -1,0 +1,96 @@
+{
+  "run_id": "gemma4_e4b_560_temp_blend",
+  "kaggle_submission_ref": 59651922,
+  "public_lb_score": 0.72847,
+  "previous_public_lb_score": 0.715298,
+  "public_lb_delta": 0.013172,
+  "attribution_note": "This run changed the Gemma 4 E4B visual token budget & adapter (280 -> 560 soft tokens with vision+language LoRA), per-model NLL temperatures, and Nelder-Mead NLL simplex weights (57/36/7) together; the +9 Fold-0 row gain (426 -> 435/596; Inner 5-fold 421 -> 433/596) and +0.013172 Public LB gain belong to the combined configuration.",
+  "folds_sha256": "9421cb7fea83a3f99057dc61206fe6dae34e926a45ddde0380996950ee89286c",
+  "gemma_adapter_provenance": {
+    "kaggle_kernel": "fuadbinsattar/onneshon-gemma4-e4b-560-vision-ft-f0",
+    "kernel_version": 1,
+    "kernel_timestamp_utc": "2026-12-09T21:44:48.347Z",
+    "adapter_artifact_dir": "/kaggle/working/gemma4_e4b_560_adapter",
+    "best_checkpoint_tag": "epoch_2.0",
+    "best_canonical_fold0_acc": 0.6594,
+    "best_canonical_fold0_hits": 393,
+    "best_canonical_fold0_val_ce": 0.87812,
+    "base_model": "unsloth/gemma-4-E4B-it",
+    "max_soft_tokens": 560,
+    "trainable_lora_params": 39481344,
+    "total_params": 6308103456,
+    "epochs": 2,
+    "effective_batch_size": 8,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.05,
+    "local_oof_npz": "error_audit_work/gemma560/oof_gemma4_e4b_560_f0.npz",
+    "local_test_npz": "error_audit_work/gemma560/test_gemma4_e4b_560_f0.npz"
+  },
+  "cyclic_tta_permutations": {
+    "pass1_canonical": {
+      "option_order_perm": [0, 1, 2, 3, 4],
+      "unpermute_inv_perm": [0, 1, 2, 3, 4],
+      "standalone_fold0_hits": 393,
+      "standalone_fold0_acc": 0.6594,
+      "standalone_temperature": 1.173409229552006
+    },
+    "pass2_cyclic_shift_plus2": {
+      "option_order_perm": [2, 3, 4, 0, 1],
+      "unpermute_inv_perm": [3, 4, 0, 1, 2],
+      "standalone_fold0_hits": 401,
+      "standalone_fold0_acc": 0.67282,
+      "standalone_temperature": 1.152182474873963
+    },
+    "aggregation": "tta_logits = 0.5 * (pass1_logits + pass2_logits) in canonical [A, B, C, D, E] order",
+    "tta_standalone_fold0_hits": 415,
+    "tta_standalone_fold0_acc": 0.69631
+  },
+  "selected_method": "New Temp-Scaled Logits + Nelder-Mead (NLL)",
+  "scale_mode": "temperature",
+  "combine_space": "logit",
+  "per_model_temperatures": {
+    "gemma4_e4b_560_ft_2x_tta": 1.087811335574353,
+    "qwen38_27b_zs": 1.644889919984863,
+    "qwen35_9b_zs": 1.4042530581794695
+  },
+  "post_blend_temperature": 1.0,
+  "weights_57_36_7_full": {
+    "w_gemma560": 0.568773,
+    "w_27b": 0.362226,
+    "w_9b": 0.069001
+  },
+  "weights_inner_5fold_mean": {
+    "w_gemma560": 0.569215,
+    "w_27b": 0.36242,
+    "w_9b": 0.068365
+  },
+  "old_baseline_fold0": {
+    "hits": 426,
+    "acc": 0.71477,
+    "nll": 0.77901
+  },
+  "new_blend_inner_5fold_oof": {
+    "hits": 433,
+    "acc": 0.72651,
+    "nll": 0.76201,
+    "w_to_r_vs_426": 42,
+    "r_to_w_vs_426": 35,
+    "net_delta_vs_426": 7
+  },
+  "new_blend_full_fold0": {
+    "hits": 435,
+    "acc": 0.72987,
+    "nll": 0.75926,
+    "w_to_r_vs_426": 43,
+    "r_to_w_vs_426": 34,
+    "net_delta_vs_426": 9
+  },
+  "test_class_distribution": {
+    "A": 768,
+    "B": 909,
+    "C": 881,
+    "D": 764,
+    "E": 625
+  }
+}

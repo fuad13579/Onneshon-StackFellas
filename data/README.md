@@ -2,4 +2,4 @@
 
 Attach competition data and model artifacts in Kaggle. Record the exact attachment names, versions, and paths once available.
 
-`splits/folds.csv` is a header-only placeholder. Shahriar will populate it with one row per labeled example and columns `id` and `fold`. Match the dataset's stable row IDs. Share the populated file only as permitted by the competition rules.
+Generate the locked split inside Kaggle from the official competition input. The generated folds.csv has one row per labeled example and columns id and fold. Keep it outside version control and share it only with written organizer permission.

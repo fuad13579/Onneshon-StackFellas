@@ -3,13 +3,16 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .env
+.kaggle/
+kaggle.json
 /data/*
 !/data/README.md
 !/data/splits/
 /data/splits/*
-!/data/splits/folds.csv
 /artifacts/
+/error_audit_work/
 /outputs/
+/submissions/*.csv
 /checkpoints/
 *.npy
 *.safetensors
