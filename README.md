@@ -36,4 +36,4 @@ We provide the full technical write-up in [docs/approach.md](docs/approach.md), 
 - `kernels/` & `notebooks/`: Kaggle GPU training/inference scripts and exploratory notebooks
 - `docs/`: [Full approach write-up](docs/approach.md), [experiment notes](docs/experiments.md), and submission notes
 
-*(Competition datasets, images, model checkpoints, and submission CSVs are excluded via `.gitignore`.)*
+
